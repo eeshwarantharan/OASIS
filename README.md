@@ -15,10 +15,15 @@ The repository includes:
 - Orientation-invariant feature extraction for IMU gesture windows.
 - Collected feature datasets, trained model artifacts, and exploratory plots.
 
+## Architecture
+
+![OASIS architecture diagram](arch_diagram.png)
+
 ## Repository Layout
 
 ```text
 .
+├── arch_diagram.png             # System architecture diagram
 ├── pipeline.py                  # Live OASIS demo and online training loop
 ├── features.py                  # 88-D orientation-invariant IMU features
 ├── eda.py                       # Exploratory data analysis figure generator
